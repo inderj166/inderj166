@@ -11,7 +11,7 @@ With hands-on experience in SDLC/STLC, test strategy, stakeholder communication,
 
 ## 🧠 About Me
 
-# Aspiring Business Analyst (BA) Associate | Former TCS Assistant System Engineer (Software Tester) <br>
+**Aspiring Business Analyst (BA) Associate | Former TCS Assistant System Engineer (Software Tester)** <br>
 
 - 🔍 Skilled in manual & automation testing, test strategy design, and full SDLC/STLC
 - 🤝 Strong customer interaction, stakeholder communication, and Agile Scrum collaboration
