@@ -1,4 +1,4 @@
-
+Hi, I'm Inderjeet Kour <br>
 QA & Assistant System Engineer | MSc Business Analytics & AI @ DCU  <br>
 
 I am a Computer Engineering graduate and former TCS QA & Assistant System Engineer pursuing my MSc in Business Analytics and AI at Dublin City University (DCU) (Jan 2027 intake). I combine experience in software testing, data operations, and analytics to build reliable data solutions.
