@@ -1,8 +1,8 @@
 # Hi, I'm Inderjeet Kour <br>
 QA & Assistant System Engineer | MSc Business Analytics & AI @ DCU  <br>
 
-I am a Computer Engineering graduate and former TCS QA & Assistant System Engineer pursuing my MSc in Business Analytics and AI at Dublin City University (DCU) (Jan 2027 intake). I combine experience in software testing, data operations, and analytics to build reliable data solutions.
-With an unwavering commitment to continuous upskilling, I am expanding my engineering background into Python data pipelines, SQL architecture, and ethical AI auditing frameworks to drive strategic corporate decisions.
+I am a Computer Engineering graduate and former TCS Assistant System Engineer (Software QA) re-entering the IT industry while pursuing my MSc in Business Analytics and AI at Dublin City University (DCU) (Jan 2027 intake). I am actively seeking opportunities in Business Analyst (BA) Associate and Software Testing / QA roles where I can bridge business requirements, quality assurance, and data-driven insights. <br>
+With hands-on experience in SDLC/STLC, test strategy, stakeholder communication, and data accuracy, I am expanding my technical toolkit into Python, SQL, and AI analytics to deliver reliable software and smarter business solutions.
 
 🎓 MSc in Business Analytics and AI — Dublin City University (DCU), Jan 2027 Intake
 🎓 B.E. in Computer Engineering — GCET, Jammu (India) 
@@ -11,7 +11,7 @@ With an unwavering commitment to continuous upskilling, I am expanding my engine
 
 ## 🧠 About Me
 
-Incoming MSc Business Analytics & AI student @ DCU (Jan 2027) | Former TCS Assistant System Engineer(Software Tester) <br>
+# Aspiring Business Analyst (BA) Associate | Former TCS Assistant System Engineer (Software Tester) <br>
 
 - 🔍 Skilled in manual & automation testing, test strategy design, and full SDLC/STLC
 - 🤝 Strong customer interaction, stakeholder communication, and Agile Scrum collaboration
